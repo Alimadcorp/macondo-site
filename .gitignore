@@ -5,6 +5,9 @@ package.json
 package-lock.json
 .env.local
 .env
+.hidden
+blog/2026.md
+
 .vercel
 
 .history.txt
